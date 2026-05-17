@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>BizTrackr Support</title>
+<meta name="description" content="Support and help for the BizTrackr app." />
+<style>
+  :root {
+    --bg: #0f1115;
+    --card: #171a21;
+    --text: #e6e8eb;
+    --muted: #9aa1ab;
+    --accent: #4f8cff;
+    --border: #262a33;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #f5f6f8;
+      --card: #ffffff;
+      --text: #1a1d23;
+      --muted: #5c6470;
+      --accent: #2563eb;
+      --border: #e3e6ea;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 20px 80px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .logo {
+    width: 72px;
+    height: 72px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, var(--accent), #8b5cf6);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 16px;
+  }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  .tagline { color: var(--muted); margin: 0; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 20px;
+  }
+  h2 { font-size: 19px; margin: 0 0 14px; }
+  .contact a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .contact a:hover { text-decoration: underline; }
+  details {
+    border-bottom: 1px solid var(--border);
+    padding: 14px 0;
+  }
+  details:last-child { border-bottom: none; }
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: "+";
+    color: var(--muted);
+    font-size: 20px;
+    margin-left: 12px;
+  }
+  details[open] summary::after { content: "\2212"; }
+  details p {
+    margin: 12px 0 0;
+    color: var(--muted);
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 40px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">B</div>
+      <h1>BizTrackr Support</h1>
+      <p class="tagline">Help and answers for your business inventory & sales app</p>
+    </header>
+
+    <div class="card contact">
+      <h2>Contact Us</h2>
+      <p>
+        Need help or have a question? Email us and we'll get back to you as soon
+        as we can:
+      </p>
+      <p>
+        <a href="mailto:support@example.com">support@example.com</a>
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <details>
+        <summary>How do I back up my data?</summary>
+        <p>
+          Open <strong>Settings</strong> and choose <strong>Backup</strong>.
+          BizTrackr creates an encrypted <code>.btb</code> file that contains
+          your products, categories, and sales. Save this file somewhere safe
+          (cloud drive, email to yourself, etc.).
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I restore from a backup?</summary>
+        <p>
+          Go to <strong>Settings &rarr; Restore</strong> and select your
+          <code>.btb</code> backup file. You'll be asked to confirm before your
+          current data is replaced. Restoring overwrites existing data, so back
+          up first if you're unsure.
+        </p>
+      </details>
+
+      <details>
+        <summary>I forgot my app PIN. What can I do?</summary>
+        <p>
+          For your security, the PIN and biometric lock protect access to your
+          data and cannot be bypassed remotely. If you have a recent
+          <code>.btb</code> backup, reinstall the app, set a new PIN, and
+          restore from that backup.
+        </p>
+      </details>
+
+      <details>
+        <summary>What does the Pro (lifetime) upgrade include?</summary>
+        <p>
+          The free version supports up to 50 products. The one-time
+          <strong>Pro lifetime</strong> purchase removes that limit so you can
+          add unlimited products. It's a single payment &mdash; no subscription.
+        </p>
+      </details>
+
+      <details>
+        <summary>I bought Pro but it's not showing up.</summary>
+        <p>
+          Open <strong>Settings</strong> and tap <strong>Restore
+          Purchases</strong>. Make sure you're signed in with the same App
+          Store / Google account you used to buy. If it still doesn't appear,
+          email us with your purchase receipt and we'll sort it out.
+        </p>
+      </details>
+
+      <details>
+        <summary>Is my data stored online?</summary>
+        <p>
+          No. BizTrackr stores your business data locally on your device.
+          Backups are only created when you choose to, and you control where
+          they're saved.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I scan barcodes?</summary>
+        <p>
+          When adding or editing a product, tap the barcode icon next to the
+          barcode field and point your camera at the product's barcode. The
+          value is filled in automatically.
+        </p>
+      </details>
+    </div>
+
+    <footer>
+      <p>BizTrackr &middot; &copy; 2026 &middot; All rights reserved</p>
+    </footer>
+  </div>
+</body>
+</html>
